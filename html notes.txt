@@ -1,0 +1,59 @@
+1.html is a web development programming used to create static websites 
+example: YouTube, cricbuzz.com, klu erp
+2.The structure of html program 
+1.html program is a collection of different tags
+2.every tag must have open and closed tags 
+ex:<html>....open tag  
+</html>...this is the closed tag
+.........................................................
+<head>
+</head>
+.........................................
+structure of HTML program
+<!Doctype>
+<html>
+<title>
+</title>
+<body>
+..................
+.....................
+.......................
+<body>
+</html>
+..............................................
+various tags used in the web development or web design:
+........................................................
+Heading Tags:
+<h1></h1>
+<h2></h2>
+<h3></h3>
+<h4></h4>
+<h5></h5>
+<h6></h6>
+
+<h1>Full stack web development</h1>
+<h3>sub heading</h3>
+....................................
+my name is lahari I am from cse dept
+<p>my name is gopi<br>i am from cse dept</p>
+
+if you want to display paragraph type  or group of lines in web page then type p tag 
+<br>...break tag or  self ended tag 
+<hr> if we want horizontal lines use this tag 
+........................................................
+example)
+write an HTML program to display an employee table with the following details 
+emdid
+empname
+empsalary
+empimage
+edit
+delete
+sol)
+<table>
+
+
+
+
+
+
